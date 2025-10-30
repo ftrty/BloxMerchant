@@ -1,9 +1,4 @@
-# Roblox Developer Marketplace
-  
-This is a project built with [Chef](https://chef.convex.dev) using [Convex](https://convex.dev) as its backend.
- You can find docs about Chef with useful information like how to deploy to production [here](https://docs.convex.dev/chef).
-  
-This project is connected to the Convex deployment named [`quirky-basilisk-450`](https://dashboard.convex.dev/d/quirky-basilisk-450).
+# RoMerchant
   
 ## Project structure
   
